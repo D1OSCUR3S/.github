@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 100 100" role="img" aria-label="D1OSCUR3S">
+  <defs><pattern id="mesh" x="0" y="0" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0 H3 M0 0 V3" fill="none" stroke="#120D0A" stroke-width="0.5"/></pattern></defs>
+  <circle cx="50" cy="50" r="50" fill="#E9E1D1"/>
+  <path fill="#120D0A" d="M22 20 H58 L61 24 L57 27 L60 31 H22 Z M26 30.5 H50 L47 36.5 H29 Z M31 36 H45 L45.3 50 L42 53 L38 49 L35 52 L30.8 49 Z M30 76 L30.5 60 L34 57 L37 61 L41 56 L45.5 59 L46 76 Z M54 76 L55 50 L59 45 L62 49 L66 43 L70 51 L71 76 Z"/>
+  <rect x="20" y="75.5" width="60" height="7.5" fill="#120D0A"/>
+  <path stroke="#E9E1D1" stroke-width="1.2" d="M35 76 V58.3 M41 76 V56 M35 52 V36 M41 52 V36 M59 76 V45 M65 76 V44.5"/>
+  <path fill="url(#mesh)" stroke="#120D0A" stroke-width="1" stroke-linejoin="round" d="M58 20 L61 24 L57 27 L60 31 H78 V20 Z M51 31 H74 L71 36 H54 Z M55 50 L59 45 L62 49 L66 43 L70 51 L70 36 H55 Z M30.8 49 L35 52 L38 49 L42 53 L45.3 50 L45.5 59 L41 56 L37 61 L34 57 L30.5 60 Z"/>
+  <path stroke="#120D0A" stroke-width="1.2" d="M35 52 V58.3 M41 52 V56 M59 36 V45 M65 36 V44.5"/>
+</svg>

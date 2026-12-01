@@ -1,16 +1,11 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/profile/assets/logo/d1oscur3s-logo-wordmark-transparent.png" />
-  <img src="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/profile/assets/logo/d1oscur3s-logo-wordmark.png" alt="D1OSCUR3S" width="420" />
-</picture>
-
-**Two developers, one organization, zero over-engineering.**
+<img src="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/brand/banner/d1oscur3s-banner.png" alt="D1OSCUR3S. Two developers, one organization, zero over-engineering." width="100%" />
 
 <p>
-  <img src="https://img.shields.io/badge/AI-LLM%20%26%20Agents-8A2BE2?style=for-the-badge" alt="AI badge" />
-  <img src="https://img.shields.io/badge/Security-Cyber-E10098?style=for-the-badge" alt="Security badge" />
-  <img src="https://img.shields.io/badge/Stack-JS%20%7C%20Python%20%7C%20React-F7DF1E?style=for-the-badge" alt="Stack badge" />
+  <img src="https://img.shields.io/badge/AI-LLM%20%26%20Agents-1E4A5F?style=for-the-badge" alt="AI badge" />
+  <img src="https://img.shields.io/badge/Security-Cyber-8C2B22?style=for-the-badge" alt="Security badge" />
+  <img src="https://img.shields.io/badge/Stack-JS%20%7C%20Python%20%7C%20React-4F7F6E?style=for-the-badge" alt="Stack badge" />
 </p>
 
 </div>
@@ -32,7 +27,7 @@ Between us, we cover the AI side and the security side of the projects we care a
 
 The name is a leetspeak take on **Dioscures** (*Dioskouroi*). In Greek mythology, the Dioscuri are Castor and Pollux, twin sons of Zeus, known for their inseparable bond and for protecting travelers and sailors. Two brothers, one mission: that is exactly how we work.
 
-Our logo shows them as two stars: Castor in blue, Pollux in orange.
+Our logo shows them as two Doric columns joined by one architrave. Both columns are broken, and the missing parts are rebuilt in code. Our full visual identity lives in [`brand/`](https://github.com/D1OSCUR3S/.github/tree/main/brand).
 
 ## 📦 Our projects
 
