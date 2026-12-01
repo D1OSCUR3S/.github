@@ -25,7 +25,8 @@ The mark is two Doric columns joined by an architrave. The left column is broken
 | `logo/d1oscur3s-logo-48.svg`, `.png` | 40 to 64 px, mesh shown as an outline only |
 | `logo/d1oscur3s-logo-24.svg`, `.png` | Below 40 px |
 | `logo/d1oscur3s-favicon-32.png` | Favicon |
-| `logo/d1oscur3s-avatar.svg`, `.png` (500 px) | GitHub organization avatar |
+| `logo/d1oscur3s-avatar.svg`, `.png` (500 px) | GitHub organization avatar: the disc on a black square. The default everywhere |
+| `logo/d1oscur3s-avatar-square.svg`, `.png` (500 px) | Marble fills the whole square, no disc. Only where the round version looks wrong, for example a Discord server icon, which is cropped to a circle |
 
 Rules:
 
