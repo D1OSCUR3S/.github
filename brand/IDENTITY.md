@@ -79,14 +79,22 @@ A Greek meander frieze can close a banner or a slide. It is drawn in `#5A4E42` o
 
 A social preview shows a bar in the project's accent color on the left, the small logo with `D1OSCUR3S`, the project name, its one-line description from its README, and the repo URL.
 
-## 8. Voice
+## 8. Project marks
+
+Each project mark sits on the same marble disc as the group logo: one object from the project's myth, in black figure, broken and repaired with the mesh.
+
+| Project | Mark | Files |
+|---|---|---|
+| Pandore | Pandora's jar, broken at the right shoulder and the lower left side | `projects/pandore/` (copied from `docs/assets/brand/` in the Pandore repo, which is the source) |
+
+## 9. Voice
 
 - Write in English everywhere.
 - Keep it professional and plain. Short sentences, no hype.
 - A README may carry one mythology wink (where the name comes from). Release notes carry none.
 
-## 9. Open points
+## 10. Open points
 
 - The accent color of each project. Aegean blue for Pandore and verdigris for Céos are placeholders.
-- The symbol of each project, taken from its myth.
+- The mark of Céos.
 - The old two-star logo files are still in `profile/assets/logo/`. The profile no longer uses them.
