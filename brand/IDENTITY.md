@@ -86,6 +86,7 @@ Each project mark sits on the same marble disc as the group logo: one object fro
 | Project | Mark | Files |
 |---|---|---|
 | Pandore | Pandora's jar, broken at the right shoulder and the lower left side | `projects/pandore/` (copied from `docs/assets/brand/` in the Pandore repo, which is the source) |
+| Céos | An armillary sphere (Coeus, the axis of heaven), broken at the top right of the ring and at the left | `projects/ceos/` (copied from `docs/assets/brand/` in the Céos repo, which is the source) |
 
 ## 9. Voice
 
@@ -96,5 +97,4 @@ Each project mark sits on the same marble disc as the group logo: one object fro
 ## 10. Open points
 
 - The accent color of each project. Aegean blue for Pandore and verdigris for Céos are placeholders.
-- The mark of Céos.
 - The old two-star logo files are still in `profile/assets/logo/`. The profile no longer uses them.
