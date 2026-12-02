@@ -77,8 +77,11 @@ A Greek meander frieze can close a banner or a slide. It is drawn in `#5A4E42` o
 | `banner/d1oscur3s-banner.png` | 1280 × 320 (@2x) | Top of the organization README |
 | `banner/social-pandore.png` | 1280 × 640 (@2x) | Social preview of the Pandore repo |
 | `banner/social-ceos.png` | 1280 × 640 (@2x) | Social preview of the Céos repo |
+| `banner/social-pandore-marketplace.png` | 1280 × 640 (@2x) | Social preview of the Pandore Marketplace repo |
 
-A social preview shows a bar in the project's accent color on the left, the small logo with `D1OSCUR3S`, the project name, its one-line description from its README, and the repo URL.
+A social preview shows a bar in the project's accent color on the left, the group avatar with `D1OSCUR3S`, the project name, its one-line description, optional tags outlined in the accent color, the repo URL, the project mark on the right, and the meander frieze at the bottom.
+
+All previews come from `banner/src/social.html`. Run `banner/src/render.sh` (needs Google Chrome) to render them and copy each one into its project repo.
 
 ## 8. Project marks
 

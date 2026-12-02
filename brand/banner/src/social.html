@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Social preview template. Rendered at 1280x640 @2x by render.sh; content comes from the query string. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root { --black:#120D0A; --bone:#EFE6D6; --marble:#E9E1D1; --grey:#A8957F; --orn:#5A4E42; --accent:#1E4A5F; }
+  * { margin:0; box-sizing:border-box; }
+  html, body { width:1280px; height:640px; overflow:hidden; background:var(--black); color:var(--bone); font-family:'IBM Plex Mono', monospace; }
+  .bar { position:absolute; left:0; top:0; bottom:0; width:14px; background:var(--accent); }
+  .org { position:absolute; left:96px; top:64px; display:flex; align-items:center; gap:18px; }
+  .org img { width:56px; height:56px; }
+  .org span { font-weight:500; font-size:22px; letter-spacing:.14em; }
+  .org b { font-weight:500; color:var(--grey); }
+  .main { position:absolute; left:96px; top:190px; width:700px; }
+  h1 { font-weight:500; font-size:96px; line-height:1; letter-spacing:-.01em; }
+  h1 small { display:block; margin-top:14px; font-size:26px; letter-spacing:.42em; color:var(--grey); }
+  p { margin-top:30px; font-size:27px; line-height:1.45; }
+  .tags { margin-top:26px; display:flex; gap:12px; }
+  .tags span { font-size:17px; letter-spacing:.08em; padding:6px 12px; border:1.5px solid var(--accent); color:var(--bone); }
+  .url { position:absolute; left:96px; bottom:76px; font-size:19px; color:var(--grey); }
+  .mark { position:absolute; right:110px; top:50%; transform:translateY(-54%); width:330px; height:330px; }
+  .frieze { position:absolute; left:14px; bottom:0; width:1266px; height:30px; }
+</style></head><body>
+<div class="bar"></div>
+<div class="org"><img src="../../logo/d1oscur3s-avatar.svg" alt=""><span>D<b>1</b>OSCUR<b>3</b>S</span></div>
+<div class="main"><h1 id="name"></h1><p id="desc"></p><div class="tags" id="tags"></div></div>
+<div class="url" id="url"></div>
+<img class="mark" id="mark" alt="">
+<svg class="frieze" preserveAspectRatio="none"><defs><pattern id="m" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M3 26 H27 V4 H9 V20 H21 V10 H15" fill="none" stroke="#5A4E42" stroke-width="2.4"/></pattern></defs><rect width="100%" height="100%" fill="url(#m)"/></svg>
+<script>
+  const q = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  document.documentElement.style.setProperty('--accent', q.get('accent'));
+  $('name').innerHTML = q.get('name') + (q.get('sub') ? `<small>${q.get('sub')}</small>` : '');
+  $('desc').textContent = q.get('desc');
+  $('url').textContent = q.get('url');
+  $('mark').src = q.get('mark');
+  (q.get('tags') || '').split(',').filter(Boolean).forEach(t => $('tags').insertAdjacentHTML('beforeend', `<span>${t}</span>`));
+</script>
+</body></html>
