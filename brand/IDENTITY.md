@@ -97,5 +97,4 @@ Each project mark sits on the same marble disc as the group logo: one object fro
 
 ## 10. Open points
 
-- The accent color of each project. Aegean blue for Pandore and verdigris for Céos are placeholders.
-- The old two-star logo files are still in `profile/assets/logo/`. The profile no longer uses them.
+- The accent color of Pandore. Aegean blue is a placeholder. Céos uses verdigris, confirmed on 2026-12-02.
