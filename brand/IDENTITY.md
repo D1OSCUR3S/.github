@@ -97,4 +97,4 @@ Each project mark sits on the same marble disc as the group logo: one object fro
 
 ## 10. Open points
 
-- The accent color of Pandore. Aegean blue is a placeholder. Céos uses verdigris, confirmed on 2026-12-02.
+None. Accent colors are confirmed: Aegean blue for Pandore (2026-12-01), verdigris for Céos (2026-12-02).
