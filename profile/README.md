@@ -36,7 +36,7 @@ Like the organization itself, every project is named after a figure or a place f
 | Project | Named after | What it is | Status |
 |---|---|---|---|
 | <a href="https://github.com/D1OSCUR3S/Ceos"><img src="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/profile/assets/ceos-logo-wordmark.png" alt="Céos" height="40" /></a> | Coeus (*Céos*), the Titan of intellect and foresight | Modular, self-hosted AI assistant that manages your calendar and todos | 🚧 In progress |
-| <a href="https://github.com/D1OSCUR3S/pandore"><img src="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/profile/assets/pandore-logo-wordmark.png" alt="Pandore" height="40" /></a> | Pandora (*Pandore*), whose jar released everything it held once opened | Modular macOS notch app where every feature is an addon. A Rust core, a native Swift shell, portable WASM addons and native addons (terminal, music, volume and brightness HUD), widgets "wings" on both sides of the notch, and a store to install addons from a file, a folder or a source such as the official [Pandore-Marketplace](https://github.com/D1OSCUR3S/Pandore-Marketplace), with automatic updates | 🧪 Alpha |
+| <a href="https://github.com/D1OSCUR3S/pandore"><img src="https://raw.githubusercontent.com/D1OSCUR3S/.github/main/profile/assets/pandore-logo-wordmark.png" alt="Pandore" height="40" /></a> | Pandora (*Pandore*), whose jar released everything it held once opened | Modular notch app where every feature is an addon, with a [marketplace](https://github.com/D1OSCUR3S/Pandore-Marketplace) to find and install them. Available on macOS, with Linux and Windows planned | 🧪 Alpha |
 
 ## 🚀 What we do
 
